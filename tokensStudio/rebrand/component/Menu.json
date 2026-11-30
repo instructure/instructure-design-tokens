@@ -109,6 +109,10 @@
     "highlightedLabelInfoColor": {
       "value": "{semantic.color.text.base}",
       "type": "color"
+    },
+    "gapHorizontal": {
+      "value": "{semantic.spacing.gap.inputElements}",
+      "type": "spacing"
     }
   },
   "menuSeparator": {
