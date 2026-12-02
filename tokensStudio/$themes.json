@@ -3125,7 +3125,10 @@
       "baseButton.aiSecondaryLoadingBackgroundBottomGradientColor": "5da212e6646ece654c929c3670467f0116da31ca",
       "baseButton.aiSecondaryLoadingBackgroundTopGradientColor": "cd2c9a7b26a8d28a5bfed32e6f13e505178176b1",
       "baseButton.tertiaryLoadingBorderColor": "309e9153ca2420742ae1c1bc09da2b528a223f55",
-      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000"
+      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
+      "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
+      "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:2",
@@ -6987,7 +6990,10 @@
       "baseButton.aiSecondaryLoadingBackgroundBottomGradientColor": "5da212e6646ece654c929c3670467f0116da31ca",
       "baseButton.aiSecondaryLoadingBackgroundTopGradientColor": "cd2c9a7b26a8d28a5bfed32e6f13e505178176b1",
       "baseButton.tertiaryLoadingBorderColor": "309e9153ca2420742ae1c1bc09da2b528a223f55",
-      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000"
+      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
+      "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
+      "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:3",
@@ -10121,7 +10127,10 @@
       "baseButton.aiSecondaryLoadingBackgroundBottomGradientColor": "5da212e6646ece654c929c3670467f0116da31ca",
       "baseButton.aiSecondaryLoadingBackgroundTopGradientColor": "cd2c9a7b26a8d28a5bfed32e6f13e505178176b1",
       "baseButton.tertiaryLoadingBorderColor": "309e9153ca2420742ae1c1bc09da2b528a223f55",
-      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000"
+      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
+      "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
+      "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:0",
@@ -13985,7 +13994,10 @@
       "baseButton.aiSecondaryLoadingBackgroundBottomGradientColor": "5da212e6646ece654c929c3670467f0116da31ca",
       "baseButton.aiSecondaryLoadingBackgroundTopGradientColor": "cd2c9a7b26a8d28a5bfed32e6f13e505178176b1",
       "baseButton.tertiaryLoadingBorderColor": "309e9153ca2420742ae1c1bc09da2b528a223f55",
-      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000"
+      "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
+      "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
+      "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:1",
