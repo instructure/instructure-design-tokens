@@ -119,6 +119,10 @@
     "selectedIndicatorColor": {
       "value": "{semantic.color.icon.onColor}",
       "type": "color"
+    },
+    "minHeight": {
+      "value": "{semantic.size.interactive.height.lg}",
+      "type": "sizing"
     }
   },
   "optionsSeparator": {

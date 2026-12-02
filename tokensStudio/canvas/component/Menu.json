@@ -112,6 +112,10 @@
     "gapHorizontal": {
       "value": "{semantic.spacing.gap.inputElements}",
       "type": "spacing"
+    },
+    "minHeight": {
+      "value": "{semantic.size.interactive.height.lg}",
+      "type": "sizing"
     }
   },
   "menuSeparator": {
