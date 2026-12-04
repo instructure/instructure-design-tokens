@@ -25,17 +25,8 @@
       "type": "color"
     },
     "borderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.1",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.muted}",
+      "type": "color"
     },
     "iconColor": {
       "value": "{semantic.color.icon.onColor}",

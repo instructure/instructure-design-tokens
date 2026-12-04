@@ -45,7 +45,7 @@
       "type": "color"
     },
     "borderColorTransparent": {
-      "value": "#00000000",
+      "value": "{semantic.color.transparentColor}",
       "type": "color"
     },
     "debugOutlineColor": {

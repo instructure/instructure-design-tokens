@@ -49,17 +49,8 @@
       "type": "color"
     },
     "dangerBorderColorInline": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "dangerIconBackground": {
       "value": "{semantic.color.background.error}",
@@ -78,17 +69,8 @@
       "type": "color"
     },
     "infoBorderColorInline": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "infoIconBackground": {
       "value": "{semantic.color.background.info}",
@@ -107,17 +89,8 @@
       "type": "color"
     },
     "successBorderColorInline": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "successIconBackground": {
       "value": "{semantic.color.background.success}",
@@ -136,17 +109,8 @@
       "type": "color"
     },
     "warningBorderColorInline": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "warningIconBackground": {
       "value": "{semantic.color.background.warning}",

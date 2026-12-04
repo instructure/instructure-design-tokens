@@ -69,17 +69,8 @@
       "type": "sizing"
     },
     "baseBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "baseTextColor": {
       "value": "{semantic.color.text.base}",
@@ -94,17 +85,8 @@
       "type": "color"
     },
     "infoBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "infoBackgroundColor": {
       "value": "{semantic.color.background.pastel.info}",
@@ -119,17 +101,8 @@
       "type": "color"
     },
     "errorBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "errorBackgroundColor": {
       "value": "{semantic.color.background.error}",
@@ -140,17 +113,8 @@
       "type": "color"
     },
     "successBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "successBackgroundColor": {
       "value": "{semantic.color.background.pastel.success}",
@@ -161,34 +125,16 @@
       "type": "color"
     },
     "warningBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "warningBackgroundColor": {
       "value": "{semantic.color.background.pastel.warning}",
       "type": "color"
     },
     "plumBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "plumBackgroundColor": {
       "value": "{semantic.color.background.pastel.plum}",
@@ -199,30 +145,12 @@
       "type": "color"
     },
     "auroraBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "skyBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "auroraBackgroundColor": {
       "value": "{semantic.color.background.pastel.aurora}",
@@ -241,17 +169,8 @@
       "type": "color"
     },
     "orangeBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "orangeBackgroundColor": {
       "value": "{semantic.color.background.pastel.orange}",
@@ -262,17 +181,8 @@
       "type": "color"
     },
     "stoneBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "stoneBackgroundColor": {
       "value": "{semantic.color.background.pastel.stone}",
@@ -283,17 +193,8 @@
       "type": "color"
     },
     "violetBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "violetBackgroundColor": {
       "value": "{semantic.color.background.pastel.violet}",
@@ -304,17 +205,8 @@
       "type": "color"
     },
     "seaBorderColor": {
-      "value": "{semantic.color.stroke.strong}",
-      "type": "color",
-      "$extensions": {
-        "studio.tokens": {
-          "modify": {
-            "type": "alpha",
-            "value": "0.2",
-            "space": "hsl"
-          }
-        }
-      }
+      "value": "{semantic.color.stroke.translucent.base}",
+      "type": "color"
     },
     "seaBackgroundColor": {
       "value": "{semantic.color.background.pastel.sea}",

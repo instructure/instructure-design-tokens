@@ -80,6 +80,8 @@
     "rebrand/semantic/layout/default",
     "rebrand/semantic/color/rebrandLight",
     "rebrand/semantic/color/rebrandDark",
+    "rebrand/semantic/color/rebrandLightHighContrast",
+    "rebrand/semantic/color/rebrandDarkHighContrast",
     "rebrand/component/AiInformation",
     "rebrand/component/Alert",
     "rebrand/component/AppNav",
