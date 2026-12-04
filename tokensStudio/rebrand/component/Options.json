@@ -117,7 +117,7 @@
           "modify": {
             "type": "alpha",
             "value": "0.1",
-            "space": "lch"
+            "space": "hsl"
           }
         }
       }
