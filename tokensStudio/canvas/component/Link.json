@@ -5,8 +5,17 @@
       "type": "color"
     },
     "textHoverColor": {
-      "value": "{semantic.color.text.interactive.navigation.primary.hover}",
-      "type": "color"
+      "value": "{semantic.color.institutional.linkColor}",
+      "type": "color",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "darken",
+            "value": "0.1",
+            "space": "hsl"
+          }
+        }
+      }
     },
     "textDisabledColor": {
       "value": "{semantic.color.text.interactive.disabled.base}",
@@ -109,7 +118,7 @@
       "type": "textDecoration"
     },
     "unstyledTextColor": {
-      "value": "{semantic.color.text.base}",
+      "value": "{semantic.color.institutional.brandFontColorDark}",
       "type": "color"
     }
   }

@@ -45,7 +45,7 @@
       "type": "color"
     },
     "asteriskColor": {
-      "value": "{semantic.color.text.error}",
+      "value": "{semantic.color.text.base}",
       "type": "color"
     },
     "borderCheckedColor": {

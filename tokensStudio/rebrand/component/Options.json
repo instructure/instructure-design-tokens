@@ -72,11 +72,20 @@
       "type": "fontWeights"
     },
     "highlightedBackground": {
-      "value": "{semantic.color.institutional.brandPrimary}",
-      "type": "color"
+      "value": "{semantic.color.background.interactive.action.primary.hover}",
+      "type": "color",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "alpha",
+            "value": "0.1",
+            "space": "lch"
+          }
+        }
+      }
     },
     "highlightedLabelColor": {
-      "value": "{semantic.color.text.inverse}",
+      "value": "{semantic.color.text.base}",
       "type": "color"
     },
     "iconPadding": {
@@ -97,7 +106,7 @@
       "type": "spacing"
     },
     "selectedBackground": {
-      "value": "{semantic.color.background.interactive.action.secondary.base}",
+      "value": "{semantic.color.background.elevatedSurface.base}",
       "type": "color"
     },
     "selectedHighlightedBackground": {
@@ -108,7 +117,7 @@
           "modify": {
             "type": "alpha",
             "value": "0.1",
-            "space": "lch"
+            "space": "hsl"
           }
         }
       }
@@ -128,6 +137,10 @@
     "nestedPadding": {
       "value": "{semantic.spacing.spaceMd}",
       "type": "spacing"
+    },
+    "minHeight": {
+      "value": "{semantic.size.interactive.height.lg}",
+      "type": "sizing"
     }
   },
   "optionsSeparator": {
