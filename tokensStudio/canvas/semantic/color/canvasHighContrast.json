@@ -1210,6 +1210,16 @@
             "type": "color"
           }
         },
+        "translucent": {
+          "base": {
+            "value": "{color.grey.grey170}",
+            "type": "color"
+          },
+          "muted": {
+            "value": "{color.grey.grey100}",
+            "type": "color"
+          }
+        },
         "interactive": {
           "focusRing": {
             "base": {
