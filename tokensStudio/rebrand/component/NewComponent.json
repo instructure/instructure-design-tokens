@@ -1,7 +1,7 @@
 {
   "newComponent": {
     "myToken": {
-      "value": "{semantic.color.background.dark}",
+      "value": "{semantic.color.background.accent.ash}",
       "type": "color"
     }
   }
