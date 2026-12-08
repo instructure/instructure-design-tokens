@@ -12,6 +12,7 @@
 | AccountItem | panelId | `string` | No | - | The id of the open account panel, set only while it is open. |
 | AccountItem | onActivate | `(event: MouseEvent<HTMLElement>) => void` | Yes | - | Called when the user clicks the item. |
 | AccountItem | elementRef | `(element: HTMLElement \| null) => void` | Yes | - | Called with the button element of the item. |
+| AccountItem | contentRequestHandlers | `{ onMouseEnter: (event: SyntheticEvent) => void onMouseLeave: () => void onFocus: (event: SyntheticEvent) => void onBlur: () => void onTouchStart: (event: SyntheticEvent) => void }` | No | - | Hover, focus and touch handlers that call `onRequestSubNavContent` of `GlobalNav`. |
 
 ### Usage
 

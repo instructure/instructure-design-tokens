@@ -12,6 +12,7 @@
 | MainNavItem | subNavId | `string` | No | - | The id of the open SubNav panel, set only while the SubNav of this item is open. |
 | MainNavItem | onActivate | `( event: MouseEvent<HTMLElement>, item: GlobalNavMainNavItem ) => void` | Yes | - | Called when the user activates the item, after `item.onClick`. |
 | MainNavItem | elementRef | `(element: HTMLElement \| null) => void` | Yes | - | Called with the link or button element of the item. |
+| MainNavItem | contentRequestHandlers | `{ onMouseEnter: (event: SyntheticEvent) => void onMouseLeave: () => void onFocus: (event: SyntheticEvent) => void onBlur: () => void onTouchStart: (event: SyntheticEvent) => void }` | No | - | Hover, focus and touch handlers that call `onRequestSubNavContent` of `GlobalNav`. |
 
 ### Usage
 
