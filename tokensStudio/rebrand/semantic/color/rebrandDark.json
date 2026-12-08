@@ -2268,41 +2268,41 @@
       "x": {
         "elevation1": {
           "dropshadow1": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         },
         "elevation2": {
           "dropshadow1": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         },
         "elevation3": {
           "dropshadow1": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         },
         "elevation4": {
           "dropshadow1": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         }
@@ -2310,41 +2310,41 @@
       "y": {
         "elevation1": {
           "dropshadow1": {
-            "value": "1px",
+            "value": "0.0625rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "2px",
+            "value": "0.125rem",
             "type": "sizing"
           }
         },
         "elevation2": {
           "dropshadow1": {
-            "value": "4px",
+            "value": "0.25rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "1px",
+            "value": "0.0625rem",
             "type": "sizing"
           }
         },
         "elevation3": {
           "dropshadow1": {
-            "value": "6px",
+            "value": "0.375rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "2px",
+            "value": "0.125rem",
             "type": "sizing"
           }
         },
         "elevation4": {
           "dropshadow1": {
-            "value": "8px",
+            "value": "0.5rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "4px",
+            "value": "0.25rem",
             "type": "sizing"
           }
         }
@@ -2352,41 +2352,41 @@
       "blur": {
         "elevation1": {
           "dropshadow1": {
-            "value": "2px",
+            "value": "0.125rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "4px",
+            "value": "0.25rem",
             "type": "sizing"
           }
         },
         "elevation2": {
           "dropshadow1": {
-            "value": "8px",
+            "value": "0.5rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "3px",
+            "value": "0.1875rem",
             "type": "sizing"
           }
         },
         "elevation3": {
           "dropshadow1": {
-            "value": "10px",
+            "value": "0.625rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "3px",
+            "value": "0.1875rem",
             "type": "sizing"
           }
         },
         "elevation4": {
           "dropshadow1": {
-            "value": "12px",
+            "value": "0.75rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "4px",
+            "value": "0.25rem",
             "type": "sizing"
           }
         }
@@ -2394,41 +2394,41 @@
       "spread": {
         "elevation1": {
           "dropshadow1": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "2px",
+            "value": "0.125rem",
             "type": "sizing"
           }
         },
         "elevation2": {
           "dropshadow1": {
-            "value": "3px",
+            "value": "0.1875rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         },
         "elevation3": {
           "dropshadow1": {
-            "value": "4px",
+            "value": "0.25rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         },
         "elevation4": {
           "dropshadow1": {
-            "value": "6px",
+            "value": "0.375rem",
             "type": "sizing"
           },
           "dropshadow2": {
-            "value": "0px",
+            "value": "0rem",
             "type": "sizing"
           }
         }

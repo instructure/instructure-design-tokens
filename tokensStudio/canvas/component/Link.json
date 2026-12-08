@@ -42,7 +42,7 @@
       "type": "fontSizes"
     },
     "fontSizeLg": {
-      "value": "22px",
+      "value": "1.375rem",
       "type": "fontSizes"
     },
     "fontWeight": {
@@ -70,7 +70,7 @@
       "type": "lineHeights"
     },
     "lineHeightLg": {
-      "value": "33px",
+      "value": "2.0625rem",
       "type": "lineHeights"
     },
     "fontFamily": {
@@ -102,8 +102,8 @@
         "value": {
           "fontFamily": "{semantic.fontFamily.base}",
           "fontWeight": "{semantic.fontWeight.body.base}",
-          "fontSize": "22px",
-          "lineHeight": "33px",
+          "fontSize": "1.375rem",
+          "lineHeight": "2.0625rem",
           "textDecoration": "underline"
         },
         "type": "typography"
