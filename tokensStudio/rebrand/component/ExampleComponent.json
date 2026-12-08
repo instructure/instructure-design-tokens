@@ -3,6 +3,10 @@
     "exampleToken": {
       "value": "{semantic.color.background.base}",
       "type": "color"
+    },
+    "anotherExmapleToken": {
+      "value": "{semantic.color.background.page}",
+      "type": "color"
     }
   }
 }
