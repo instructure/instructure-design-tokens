@@ -78,6 +78,7 @@
     "canvas/component/TruncateText",
     "canvas/component/View",
     "canvas/component/ExampleComponent",
+    "canvas/component/NewComponent",
     "rebrand/semantic/layout/default",
     "rebrand/semantic/color/rebrandLight",
     "rebrand/semantic/color/rebrandDark",
@@ -154,6 +155,7 @@
     "rebrand/component/TreeBrowser",
     "rebrand/component/TruncateText",
     "rebrand/component/View",
-    "rebrand/component/ExampleComponent"
+    "rebrand/component/ExampleComponent",
+    "rebrand/component/NewComponent"
   ]
 }

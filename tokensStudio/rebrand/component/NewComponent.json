@@ -1,0 +1,8 @@
+{
+  "newComponent": {
+    "myToken": {
+      "value": "{semantic.color.background.dark}",
+      "type": "color"
+    }
+  }
+}

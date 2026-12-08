@@ -79,7 +79,8 @@
       "rebrand/component/MobileSharedTokens": "enabled",
       "rebrand/component/SkeletonLoader": "enabled",
       "rebrand/component/SegmentedControl": "enabled",
-      "rebrand/component/ExampleComponent": "enabled"
+      "rebrand/component/ExampleComponent": "enabled",
+      "rebrand/component/NewComponent": "enabled"
     },
     "$figmaStyleReferences": {
       "elevation1": "S:0c22a809359ba629b2e09fde021efd3495cd9543,",
@@ -3129,10 +3130,7 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
-      "byline.titleMargin": "1635acb51dd83e724b81199326580fc0f8ee577a",
-      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "16ad5c12cbb78a1987008b62b124a19700fe9835",
-      "exampleComponent.exampleToken": "df5dc0006d551f42d7428f2416b80207cb2e7c71"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:2",
@@ -3218,7 +3216,8 @@
       "rebrand/component/MobileSharedTokens": "enabled",
       "rebrand/component/SkeletonLoader": "enabled",
       "rebrand/component/SegmentedControl": "enabled",
-      "rebrand/component/ExampleComponent": "enabled"
+      "rebrand/component/ExampleComponent": "enabled",
+      "rebrand/component/NewComponent": "enabled"
     },
     "$figmaStyleReferences": {
       "avatar.boxShadow": "S:ce597b947227d2e4b1f0fa80d2b7be88a5987dc2,",
@@ -6998,10 +6997,7 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
-      "byline.titleMargin": "1635acb51dd83e724b81199326580fc0f8ee577a",
-      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "16ad5c12cbb78a1987008b62b124a19700fe9835",
-      "exampleComponent.exampleToken": "df5dc0006d551f42d7428f2416b80207cb2e7c71"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:3",
@@ -7087,7 +7083,8 @@
       "canvas/component/MobileSharedTokens": "enabled",
       "canvas/component/SkeletonLoader": "enabled",
       "canvas/component/SegmentedControl": "enabled",
-      "canvas/component/ExampleComponent": "enabled"
+      "canvas/component/ExampleComponent": "enabled",
+      "canvas/component/NewComponent": "enabled"
     },
     "$figmaStyleReferences": {
       "primaryBg": "S:7bfe47b8656807754868fc09a300778c7b28a4ea,",
@@ -10139,10 +10136,7 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
-      "byline.titleMargin": "1635acb51dd83e724b81199326580fc0f8ee577a",
-      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "16ad5c12cbb78a1987008b62b124a19700fe9835",
-      "exampleComponent.exampleToken": "df5dc0006d551f42d7428f2416b80207cb2e7c71"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:0",
@@ -10228,7 +10222,8 @@
       "canvas/component/MobileSharedTokens": "enabled",
       "canvas/component/SkeletonLoader": "enabled",
       "canvas/component/SegmentedControl": "enabled",
-      "canvas/component/ExampleComponent": "enabled"
+      "canvas/component/ExampleComponent": "enabled",
+      "canvas/component/NewComponent": "enabled"
     },
     "$figmaStyleReferences": {
       "primaryBg": "S:7bfe47b8656807754868fc09a300778c7b28a4ea,",
@@ -14010,10 +14005,7 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
-      "byline.titleMargin": "1635acb51dd83e724b81199326580fc0f8ee577a",
-      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "16ad5c12cbb78a1987008b62b124a19700fe9835",
-      "exampleComponent.exampleToken": "df5dc0006d551f42d7428f2416b80207cb2e7c71"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:1",
