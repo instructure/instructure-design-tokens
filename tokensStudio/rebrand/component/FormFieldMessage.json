@@ -27,6 +27,10 @@
     "fontFamily": {
       "value": "{semantic.fontFamily.base}",
       "type": "fontFamilies"
+    },
+    "onColorTextColor": {
+      "value": "{semantic.color.text.onColor}",
+      "type": "color"
     }
   }
 }

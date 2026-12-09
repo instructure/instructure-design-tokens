@@ -108,6 +108,14 @@
     "highlightedLabelInfoColor": {
       "value": "{semantic.color.text.muted}",
       "type": "color"
+    },
+    "gapHorizontal": {
+      "value": "{semantic.spacing.gap.inputElements}",
+      "type": "spacing"
+    },
+    "minHeight": {
+      "value": "{semantic.size.interactive.height.lg}",
+      "type": "sizing"
     }
   },
   "menuSeparator": {

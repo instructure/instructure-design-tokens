@@ -5,8 +5,17 @@
       "type": "color"
     },
     "textHoverColor": {
-      "value": "{semantic.color.text.interactive.navigation.primary.hover}",
-      "type": "color"
+      "value": "{semantic.color.institutional.linkColor}",
+      "type": "color",
+      "$extensions": {
+        "studio.tokens": {
+          "modify": {
+            "type": "darken",
+            "value": "0.1",
+            "space": "hsl"
+          }
+        }
+      }
     },
     "textDisabledColor": {
       "value": "{semantic.color.text.interactive.disabled.base}",
@@ -33,7 +42,7 @@
       "type": "fontSizes"
     },
     "fontSizeLg": {
-      "value": "22px",
+      "value": "1.375rem",
       "type": "fontSizes"
     },
     "fontWeight": {
@@ -61,7 +70,7 @@
       "type": "lineHeights"
     },
     "lineHeightLg": {
-      "value": "33px",
+      "value": "2.0625rem",
       "type": "lineHeights"
     },
     "fontFamily": {
@@ -93,8 +102,8 @@
         "value": {
           "fontFamily": "{semantic.fontFamily.base}",
           "fontWeight": "{semantic.fontWeight.body.base}",
-          "fontSize": "22px",
-          "lineHeight": "33px",
+          "fontSize": "1.375rem",
+          "lineHeight": "2.0625rem",
           "textDecoration": "underline"
         },
         "type": "typography"
@@ -109,7 +118,7 @@
       "type": "textDecoration"
     },
     "unstyledTextColor": {
-      "value": "{semantic.color.text.base}",
+      "value": "{semantic.color.institutional.brandFontColorDark}",
       "type": "color"
     }
   }

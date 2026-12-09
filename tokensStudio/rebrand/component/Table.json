@@ -1,7 +1,7 @@
 {
   "table": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {
@@ -23,7 +23,7 @@
   },
   "tableBody": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {
@@ -45,7 +45,7 @@
   },
   "tableHead": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {
@@ -67,7 +67,7 @@
   },
   "tableCell": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {
@@ -101,7 +101,7 @@
   },
   "tableRowHeader": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {
@@ -135,7 +135,7 @@
   },
   "tableRow": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {
@@ -173,7 +173,7 @@
   },
   "tableColHeader": {
     "background": {
-      "value": "{semantic.color.background.base}",
+      "value": "{semantic.color.background.container}",
       "type": "color"
     },
     "color": {

@@ -149,7 +149,7 @@
       "type": "color"
     },
     "xSmallRadius": {
-      "value": "1em",
+      "value": "1.25em",
       "type": "borderRadius"
     },
     "smallRadius": {
@@ -165,7 +165,7 @@
       "type": "borderRadius"
     },
     "xSmallBorderOffset": {
-      "value": "0.94em",
+      "value": "1.17em",
       "type": "spacing"
     },
     "smallBorderOffset": {
