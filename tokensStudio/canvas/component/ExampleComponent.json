@@ -1,0 +1,8 @@
+{
+  "exampleComponent": {
+    "exampleToken": {
+      "value": "{semantic.color.background.onColor}",
+      "type": "color"
+    }
+  }
+}
