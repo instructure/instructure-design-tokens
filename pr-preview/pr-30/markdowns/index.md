@@ -26,6 +26,11 @@
 - [Theming](./theming.md)
 - [Using icons](./UsingIcons.md): Guidelines for using icons with proper accessibility roles, size variants, and color options. Line icons for light backgrounds, solid for dark backgrounds. Icons scale with parent font-size by default.
 
+#### Upgrading
+
+- [Upgrade guide v11](./upgrade-guide-v11.md): v11 removes deprecated APIs: `InstUISettingsProvider` `as` prop, Table props (use context), and global theming (`canvas.use()`). Codemods automate most changes. Check for API changes like `getComputedStyle` returning `undefined` and TimeSelect behavior on clear.
+- [Upgrade guide](./upgrade-guide.md): Upgrade from the `/v11_6` to the `/v11_7` components. Covers the new token-based theming engine (runs side-by-side with the legacy one), the switch to Lucide-based icons, central focus rings via `SharedTokens`, codemods (`updateInstUIImportVersions`, `migrateToNewIcons`, `multiVersionThemeVariablesCodemod`) and per-component breaking changes.
+
 ### Components
 
 - [InstUISettingsProvider](./InstUISettingsProvider.md): A global configuration component for applying themes and text direction settings across an application. It wraps Emotion's ThemeProvider and supports nested providers for theme inheritance and overrides. Also manages text direction (LTR/RTL) via context for descendant components.
