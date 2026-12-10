@@ -2635,7 +2635,7 @@
       "tabsTab.zIndex": "3cdc1b194587f7be6cb5632c8325e54e2a7576ab",
       "tag.defaultBackground": "223fd30bafbaf2c4b988c116c485454a783a9329",
       "tag.defaultBackgroundHover": "0b1e922f599b72b32ad90f41d98a230ead24be42",
-      "tag.defaultBorderColor": "ad5d410ac7273b169a959b9b4d2f61093682ca18",
+      "tag.defaultBorderColor": "413e2e46874ab7a2833391ee41a17abfe07d65c3",
       "tag.defaultBorderRadius": "5f477230f53ede09cf6524640340a578c30c427a",
       "tag.defaultBorderStyle": "f1dc33ea64ad3a5a9b9e4637d4e0d3f0faaf786d",
       "tag.inlineBorderStyle": "76657643ace2b6f41c11f12378b7995dd706744d",
@@ -3128,7 +3128,10 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
+      "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
+      "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:2",
@@ -6500,7 +6503,7 @@
       "tabsTab.zIndex": "3cdc1b194587f7be6cb5632c8325e54e2a7576ab",
       "tag.defaultBackground": "223fd30bafbaf2c4b988c116c485454a783a9329",
       "tag.defaultBackgroundHover": "0b1e922f599b72b32ad90f41d98a230ead24be42",
-      "tag.defaultBorderColor": "ad5d410ac7273b169a959b9b4d2f61093682ca18",
+      "tag.defaultBorderColor": "413e2e46874ab7a2833391ee41a17abfe07d65c3",
       "tag.defaultBorderRadius": "5f477230f53ede09cf6524640340a578c30c427a",
       "tag.defaultBorderStyle": "f1dc33ea64ad3a5a9b9e4637d4e0d3f0faaf786d",
       "tag.inlineBorderStyle": "76657643ace2b6f41c11f12378b7995dd706744d",
@@ -6993,7 +6996,10 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
+      "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
+      "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:3",
@@ -9553,7 +9559,7 @@
       "tabsTab.zIndex": "3cdc1b194587f7be6cb5632c8325e54e2a7576ab",
       "tag.defaultBackground": "223fd30bafbaf2c4b988c116c485454a783a9329",
       "tag.defaultBackgroundHover": "0b1e922f599b72b32ad90f41d98a230ead24be42",
-      "tag.defaultBorderColor": "ad5d410ac7273b169a959b9b4d2f61093682ca18",
+      "tag.defaultBorderColor": "413e2e46874ab7a2833391ee41a17abfe07d65c3",
       "tag.defaultBorderRadius": "5f477230f53ede09cf6524640340a578c30c427a",
       "tag.defaultBorderStyle": "f1dc33ea64ad3a5a9b9e4637d4e0d3f0faaf786d",
       "tag.inlineBorderStyle": "76657643ace2b6f41c11f12378b7995dd706744d",
@@ -10130,7 +10136,10 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
+      "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
+      "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:0",
@@ -13420,7 +13429,7 @@
       "tabsTab.zIndex": "3cdc1b194587f7be6cb5632c8325e54e2a7576ab",
       "tag.defaultBackground": "223fd30bafbaf2c4b988c116c485454a783a9329",
       "tag.defaultBackgroundHover": "0b1e922f599b72b32ad90f41d98a230ead24be42",
-      "tag.defaultBorderColor": "ad5d410ac7273b169a959b9b4d2f61093682ca18",
+      "tag.defaultBorderColor": "413e2e46874ab7a2833391ee41a17abfe07d65c3",
       "tag.defaultBorderRadius": "5f477230f53ede09cf6524640340a578c30c427a",
       "tag.defaultBorderStyle": "f1dc33ea64ad3a5a9b9e4637d4e0d3f0faaf786d",
       "tag.inlineBorderStyle": "76657643ace2b6f41c11f12378b7995dd706744d",
@@ -13997,7 +14006,10 @@
       "baseButton.tertiaryLoadingTextColor": "bf997dfe248c986b5a3b38a3a39e7632addf9000",
       "formFieldMessage.onColorTextColor": "76a83770beee13fc39a974564ae6e5ecc90848bd",
       "menuItem.minHeight": "1c745b9fc7f079dead2ab4d67cf379a99d93ac1b",
-      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3"
+      "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
+      "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
+      "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:1",
