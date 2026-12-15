@@ -3166,7 +3166,9 @@
       "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
       "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
       "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
-      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f",
+      "byline.titleMargin": "f02644fcee4be23e1f0331838615e8d492f41f2d",
+      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "f4ff830eb7a3912f435b53255067a52138f14ccb"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:2",
@@ -7034,7 +7036,9 @@
       "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
       "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
       "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
-      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f",
+      "byline.titleMargin": "f02644fcee4be23e1f0331838615e8d492f41f2d",
+      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "f4ff830eb7a3912f435b53255067a52138f14ccb"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:3",
@@ -10209,7 +10213,9 @@
       "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
       "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
       "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
-      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f",
+      "byline.titleMargin": "f02644fcee4be23e1f0331838615e8d492f41f2d",
+      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "f4ff830eb7a3912f435b53255067a52138f14ccb"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:0",
@@ -14079,7 +14085,9 @@
       "optionsItem.minHeight": "ddaf72eb8c5325b8846a9885f6ae04d21a43faa3",
       "optionsItem.borderRadius": "ff5b03a59e15af56a4e6b6f93d243ef4b7bc7e03",
       "options.verticalGap": "84bbcb90240d453a59d9a687b85e2a09377e4ac9",
-      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f"
+      "options.padding": "620342aa6924172fdb6c20c58292da8acaaf0d7f",
+      "byline.titleMargin": "f02644fcee4be23e1f0331838615e8d492f41f2d",
+      "topNavBarActionItems.smallViewportActionItemContainerMaxWidth": "f4ff830eb7a3912f435b53255067a52138f14ccb"
     },
     "$figmaCollectionId": "VariableCollectionId:2374:727",
     "$figmaModeId": "2374:1",

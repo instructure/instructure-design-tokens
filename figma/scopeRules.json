@@ -182,5 +182,29 @@
         "EFFECT_FLOAT"
       ]
     }
-  ]
+  ],
+  "publishing": {
+    "published": [
+      {
+        "match": "sharedTokens"
+      },
+      {
+        "match": "text",
+        "type": "color"
+      },
+      {
+        "match": "heading",
+        "type": "color"
+      },
+      {
+        "match": "chart",
+        "type": "color"
+      }
+    ],
+    "hidden": [
+      {
+        "match": "sharedTokens.legacy"
+      }
+    ]
+  }
 }
