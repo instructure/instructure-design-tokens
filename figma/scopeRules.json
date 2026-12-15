@@ -136,6 +136,29 @@
       "scopes": [
         "TEXT_FILL"
       ]
+    },
+    {
+      "match": "chart.*",
+      "type": "color",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ]
+    },
+    {
+      "match": "*label*",
+      "type": "color",
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "semantic.dropShadow.*",
+      "type": "sizing",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ]
     }
   ]
 }
