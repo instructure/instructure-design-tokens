@@ -154,6 +154,13 @@
       ]
     },
     {
+      "match": "*focusOutline*",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR"
+      ]
+    },
+    {
       "match": "semantic.dropShadow.*",
       "type": "sizing",
       "scopes": [
