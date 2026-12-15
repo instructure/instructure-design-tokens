@@ -92,6 +92,21 @@
       ]
     },
     {
+      "match": "heading.*",
+      "type": "color",
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "heading.borderColor",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR",
+        "SHAPE_FILL"
+      ]
+    },
+    {
       "match": "*shadow*",
       "type": "color",
       "scopes": [
