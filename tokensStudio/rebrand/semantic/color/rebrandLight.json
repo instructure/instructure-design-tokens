@@ -1950,12 +1950,7 @@
         },
         "brand": {
           "value": "{color.navy.navy170}",
-          "type": "color",
-          "$extensions": {
-            "com.figma.scopes": [
-              "STROKE_COLOR"
-            ]
-          }
+          "type": "color"
         },
         "interactive": {
           "action": {

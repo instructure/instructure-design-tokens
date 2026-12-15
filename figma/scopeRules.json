@@ -1,0 +1,210 @@
+{
+  "types": {
+    "spacing": [
+      "GAP"
+    ],
+    "sizing": [
+      "WIDTH_HEIGHT"
+    ],
+    "borderRadius": [
+      "CORNER_RADIUS"
+    ],
+    "borderWidth": [
+      "STROKE_FLOAT"
+    ],
+    "opacity": [
+      "OPACITY"
+    ],
+    "fontSizes": [
+      "FONT_SIZE"
+    ],
+    "lineHeights": [
+      "LINE_HEIGHT"
+    ],
+    "letterSpacing": [
+      "LETTER_SPACING"
+    ],
+    "paragraphSpacing": [
+      "PARAGRAPH_SPACING"
+    ],
+    "fontWeights": [
+      "FONT_WEIGHT"
+    ],
+    "fontFamilies": [
+      "FONT_FAMILY"
+    ],
+    "text": [
+      "TEXT_CONTENT"
+    ],
+    "duration": [
+      "ALL_SCOPES"
+    ],
+    "cubicBezier": [
+      "ALL_SCOPES"
+    ],
+    "dimension": [
+      "ALL_SCOPES"
+    ],
+    "number": [
+      "ALL_SCOPES"
+    ],
+    "color": [
+      "ALL_SCOPES"
+    ]
+  },
+  "overrides": [
+    {
+      "match": "semantic.color.text.*",
+      "type": "color",
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "semantic.color.icon.*",
+      "type": "color",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "semantic.color.background.*",
+      "type": "color",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    {
+      "match": "semantic.color.stroke.*",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR",
+        "SHAPE_FILL"
+      ]
+    },
+    {
+      "match": "semantic.color.dropShadow*",
+      "type": "color",
+      "scopes": [
+        "EFFECT_COLOR"
+      ]
+    },
+    {
+      "match": "heading.*",
+      "type": "color",
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "heading.borderColor",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR",
+        "SHAPE_FILL"
+      ]
+    },
+    {
+      "match": "*shadow*",
+      "type": "color",
+      "scopes": [
+        "EFFECT_COLOR"
+      ]
+    },
+    {
+      "match": "*background*",
+      "type": "color",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL"
+      ]
+    },
+    {
+      "match": "*border*",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR",
+        "SHAPE_FILL"
+      ]
+    },
+    {
+      "match": "*stroke*",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR",
+        "SHAPE_FILL"
+      ]
+    },
+    {
+      "match": "*icon*",
+      "type": "color",
+      "scopes": [
+        "SHAPE_FILL",
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "*text*",
+      "type": "color",
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "chart.*",
+      "type": "color",
+      "scopes": [
+        "FRAME_FILL",
+        "SHAPE_FILL",
+        "STROKE_COLOR"
+      ]
+    },
+    {
+      "match": "*label*",
+      "type": "color",
+      "scopes": [
+        "TEXT_FILL"
+      ]
+    },
+    {
+      "match": "*focusOutline*",
+      "type": "color",
+      "scopes": [
+        "STROKE_COLOR"
+      ]
+    },
+    {
+      "match": "semantic.dropShadow.*",
+      "type": "sizing",
+      "scopes": [
+        "EFFECT_FLOAT"
+      ]
+    }
+  ],
+  "publishing": {
+    "published": [
+      {
+        "match": "sharedTokens"
+      },
+      {
+        "match": "text",
+        "type": "color"
+      },
+      {
+        "match": "heading",
+        "type": "color"
+      },
+      {
+        "match": "chart",
+        "type": "color"
+      }
+    ],
+    "hidden": [
+      {
+        "match": "sharedTokens.legacy"
+      }
+    ]
+  }
+}

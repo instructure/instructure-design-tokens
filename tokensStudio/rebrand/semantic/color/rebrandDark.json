@@ -1887,12 +1887,7 @@
         },
         "brand": {
           "value": "{color.navy.navy10}",
-          "type": "color",
-          "$extensions": {
-            "com.figma.scopes": [
-              "STROKE_COLOR"
-            ]
-          }
+          "type": "color"
         },
         "interactive": {
           "disabled": {
