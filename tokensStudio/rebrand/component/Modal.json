@@ -75,7 +75,7 @@
       "type": "borderWidth"
     },
     "fullScreenMargin": {
-      "value": "40px",
+      "value": "2.5rem",
       "type": "spacing"
     }
   },
