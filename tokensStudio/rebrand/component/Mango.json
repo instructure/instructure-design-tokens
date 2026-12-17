@@ -7,6 +7,10 @@
     "otter": {
       "value": "{semantic.color.background.success}",
       "type": "color"
+    },
+    "raccoon": {
+      "value": "{semantic.color.background.accent.aurora}",
+      "type": "color"
     }
   }
 }
