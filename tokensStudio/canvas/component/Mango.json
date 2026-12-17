@@ -1,7 +1,7 @@
 {
   "mango": {
     "fox": {
-      "value": "{semantic.color.institutional.brandPrimary}",
+      "value": "{semantic.color.icon.warning}",
       "type": "color"
     },
     "otter": {
