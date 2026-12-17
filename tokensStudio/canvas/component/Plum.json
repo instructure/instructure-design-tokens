@@ -1,7 +1,7 @@
 {
   "plum": {
     "badger": {
-      "value": "{semantic.color.background.interactive.action.success.base}",
+      "value": "{semantic.color.background.pastel.warning}",
       "type": "color"
     }
   }
