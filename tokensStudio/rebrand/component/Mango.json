@@ -1,0 +1,12 @@
+{
+  "mango": {
+    "fox": {
+      "value": "{semantic.color.institutional.brandPrimary}",
+      "type": "color"
+    },
+    "otter": {
+      "value": "{semantic.color.institutional.brandPrimary}",
+      "type": "color"
+    }
+  }
+}
