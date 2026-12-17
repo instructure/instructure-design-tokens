@@ -1,7 +1,7 @@
 {
   "plum": {
     "badger": {
-      "value": "{semantic.color.institutional.brandPrimary}",
+      "value": "{semantic.color.background.error}",
       "type": "color"
     }
   }
