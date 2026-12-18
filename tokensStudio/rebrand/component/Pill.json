@@ -65,7 +65,7 @@
       "type": "fontWeights"
     },
     "maxWidth": {
-      "value": "240px",
+      "value": "15rem",
       "type": "sizing"
     },
     "baseBorderColor": {

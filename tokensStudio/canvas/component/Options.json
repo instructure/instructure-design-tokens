@@ -15,6 +15,14 @@
     "nestedLabelPaddingHorizontal": {
       "value": "{semantic.spacing.spaceMd}",
       "type": "spacing"
+    },
+    "padding": {
+      "value": "{semantic.spacing.spaceSm}",
+      "type": "spacing"
+    },
+    "verticalGap": {
+      "value": "{semantic.spacing.spaceXs}",
+      "type": "spacing"
     }
   },
   "optionsItem": {
@@ -141,6 +149,10 @@
     "minHeight": {
       "value": "{semantic.size.interactive.height.lg}",
       "type": "sizing"
+    },
+    "borderRadius": {
+      "value": "{semantic.borderRadius.sm}",
+      "type": "borderRadius"
     }
   },
   "optionsSeparator": {
